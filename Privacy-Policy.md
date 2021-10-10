@@ -1,5 +1,5 @@
 Privacy and Policy
-Last Updated: August 1st, 2018
+Last Updated: October 1, 2021
 
 This Privacy Policy describes the policies and procedures of Quanta Labs, Inc (“we,” “our,” or “us”) pertaining to the collection, use, and disclosure of your information on www.sefwallet.com and related mobile applications and products we offer (the “Services” or “Sef Wallet”).
 
