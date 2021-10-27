@@ -9,6 +9,7 @@ Relevant for S(ef) and/or H(armony)
    a. Guardian app
    b. Ledger guardian support
    c. Trezor guardian support
+6. Link to new WalletConnect dapp 
 
 ## Education
 
