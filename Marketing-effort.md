@@ -5,11 +5,11 @@ Relevant for S(ef) and/or H(armony)
 1. Launched to Appstore and playstore (S+H)
 3. Announce Whitehat bounty
 4. Milestones based such as Total balance/or Total Wallet (S)
-5. Features announcements
-   a. Guardian app
-   b. Ledger guardian support
-   c. Trezor guardian support
-6. Link to new WalletConnect dapp 
+5. Features announcements  
+   a. Guardian app  
+   b. Ledger guardian support  
+   c. Trezor guardian support  
+6. Link to new WalletConnect dapp  
    a. Davinci ?
 
 ## Education
