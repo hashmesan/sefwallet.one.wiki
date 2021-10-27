@@ -10,6 +10,7 @@ Relevant for S(ef) and/or H(armony)
    b. Ledger guardian support
    c. Trezor guardian support
 6. Link to new WalletConnect dapp 
+   a. Davinci ?
 
 ## Education
 
