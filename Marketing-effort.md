@@ -24,3 +24,9 @@ Relevant for S(ef) and/or H(armony)
 2. Tutorial: How to add liquidity to Sushiswap. (140%+ APR) with Sef Wallet (S+H)
 3. Tutorial: How to recover wallet with Sef
 4. Tutorial: How to add guardian (future) (S+H)
+
+## Partners
+
+1. Davinci after they implement WC
+2. Sushiwap (add liquidity) with Sef?
+3. Viperswap (add liquidity( with Sef
