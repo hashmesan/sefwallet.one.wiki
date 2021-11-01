@@ -12,6 +12,12 @@ Relevant for S(ef) and/or H(armony)
 6. Link to new WalletConnect dapp  
    a. Davinci ?
 
+## Backlinks
+
+1. https://docs.harmony.one/home/developers/wallets  (WalletConnect integration)
+2. Mobile wallets: https://docs.harmony.one/home/network/wallets/mobile-wallets (right after Trust Wallet)
+3. https://open.harmony.one/22m-on-social-wallet-security ($1M DAO Wallet)
+
 ## Education
 
 1. Tutorial: Creating smart wallet with Sef
