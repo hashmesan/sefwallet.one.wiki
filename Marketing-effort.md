@@ -14,9 +14,12 @@ Relevant for S(ef) and/or H(armony)
 
 ## Backlinks
 
-1. https://docs.harmony.one/home/developers/wallets  (WalletConnect integration)
+1. https://docs.harmony.one/home/developers/wallets  
+    New section on WalletConnect, use content from https://sefwallet.gitbook.io/sef-wallet/developers/wallet-connect
 2. Mobile wallets: https://docs.harmony.one/home/network/wallets/mobile-wallets (right after Trust Wallet)
+    Use content on sefwallet.one + tutorial link to https://sefwallet.gitbook.io/sef-wallet/sef-+-sushi-liquidity-mine
 3. https://open.harmony.one/22m-on-social-wallet-security ($1M DAO Wallet)
+    Page like this for mobile app sef wallet
 
 ## Education
 
