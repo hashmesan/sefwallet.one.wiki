@@ -28,5 +28,5 @@ Relevant for S(ef) and/or H(armony)
 ## Partners
 
 1. Davinci after they implement WC
-2. Sushiwap (add liquidity) with Sef?
-3. Viperswap (add liquidity( with Sef
+2. Sushiwap (add liquidity) with Sef? 
+3. Viperswap (add liquidity)- PR WC fix https://github.com/VenomProtocol/venomswap-interface/pull/36
