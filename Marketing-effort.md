@@ -24,7 +24,7 @@ Relevant for S(ef) and/or H(armony)
 ## Education
 
 1. Tutorial: Creating smart wallet with Sef
-2. Tutorial: How to add liquidity to Sushiswap. (140%+ APR) with Sef Wallet (S+H)
+2. Tutorial: How to add liquidity to Sushiswap. with Sef Wallet (S+H) [Link](https://sefwallet.gitbook.io/sef-wallet/sef-+-sushi-liquidity-mine)
 3. Tutorial: How to recover wallet with Sef
 4. Tutorial: How to add guardian (future) (S+H)
 
